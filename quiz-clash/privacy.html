@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz Clash – Privacy Policy</title>
+    <meta name="description" content="How the Quiz Clash app handles your data." />
+    <style>
+      :root {
+        --bg: #fff4dc;
+        --card: #ffffff;
+        --text: #24303f;
+        --muted: #5b6573;
+        --accent: #167575;
+        --line: #efe2c4;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #10181f;
+          --card: #18232c;
+          --text: #eef3f3;
+          --muted: #a6b4b8;
+          --accent: #3cc4b9;
+          --line: #26343e;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 16px 64px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 28px 24px;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 30px;
+        line-height: 1.2;
+      }
+      h2 {
+        margin: 32px 0 8px;
+        font-size: 20px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      a {
+        color: var(--accent);
+      }
+      ul {
+        padding-left: 22px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0;
+        font-size: 15px;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 10px 8px;
+        border-bottom: 1px solid var(--line);
+      }
+      th {
+        color: var(--muted);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <h1>Quiz Clash – Privacy Policy</h1>
+        <p class="muted">Effective date: 7 December 2026</p>
+
+        <p>
+          This policy explains how the <strong>Quiz Clash</strong> app (package <code>com.dropwise.quizclash</code>,
+          "the app") handles information. The app is made by Jihad Hasan Joy, an independent developer ("I", "me"). If
+          you have a question, write to <a href="mailto:jihadhasanjoy@gmail.com">jihadhasanjoy@gmail.com</a>.
+        </p>
+
+        <h2>The short version</h2>
+        <ul>
+          <li>You play as a guest: no email or password is needed. Signing in with Google is optional.</li>
+          <li>
+            Your player name and avatar are public to other players: they appear on the scoreboard, in "recent wins" and
+            in online matches. Choose a name you are happy for others to see.
+          </li>
+          <li>Your match history is kept on your phone and backed up to your account so it survives a new phone.</li>
+          <li>
+            The app uses Google services for sign-in, its online features, ads, statistics and crash reports, and
+            RevenueCat for purchases. These are described below.
+          </li>
+          <li>You can delete your account and its data from inside the app at any time.</li>
+          <li>I do not sell your data.</li>
+        </ul>
+
+        <h2>1. Your account</h2>
+        <p>
+          When you start, the app creates an anonymous guest account with Google Firebase Authentication. It has a
+          random ID and no personal details. If you choose "Sign in with Google", your guest account is linked to your
+          Google account, and Firebase receives your Google account ID, email address and name so you can sign in again
+          on another phone. The app does not show your email to other players.
+        </p>
+        <p>
+          A guest's online data is kept for 7 days after their last visit, then removed. Signed-in accounts are kept
+          until you delete them.
+        </p>
+
+        <h2>2. What other players can see</h2>
+        <table>
+          <tr>
+            <th>Information</th>
+            <th>Where it appears</th>
+          </tr>
+          <tr>
+            <td>Player name and avatar</td>
+            <td>
+              Online matches, friends lists, the "Top players" scoreboard and "Recent wins". Names are unique: the app
+              keeps a list of names in use so two players can't share one. A name you haven't used for 60 days can be
+              taken by someone else.
+            </td>
+          </tr>
+          <tr>
+            <td>Match counts and wins</td>
+            <td>The scoreboard (today and all time), including wins against the AI.</td>
+          </tr>
+          <tr>
+            <td>Your latest win</td>
+            <td>"Recent wins" for one day: your name, your opponent's name, the game and how many guesses it took.</td>
+          </tr>
+          <tr>
+            <td>Friend code and online status</td>
+            <td>Your friend code lets others add you; friends can see when you are online.</td>
+          </tr>
+        </table>
+
+        <h2>3. Online matches</h2>
+        <p>
+          Friendly and Quick Match games run through Google Firebase Realtime Database. A match stores both players'
+          names and avatars, the guesses and answers, and the secrets, which are revealed only at the end so the result
+          can be checked. Live reactions (emoji) are passed between the two phones during the match and are not kept.
+          Finished match rooms, invitations and reactions are deleted automatically within about a day.
+        </p>
+        <p>
+          You can block a player or report a match (for example for an offensive name). A report stores who reported,
+          who was reported, the match and the reason, so I can review it.
+        </p>
+
+        <h2>4. Stored with your account</h2>
+        <p>
+          In Google Firebase Firestore: your profile (name, avatar, friend code), your friends, friend requests, the
+          players you blocked, and your match history (game, result, opponent's name, number of guesses and time), so
+          your stats are back after a reinstall or on a new phone.
+        </p>
+
+        <h2>5. On your phone only</h2>
+        <p>
+          Your settings (language, theme, sound and vibration), the secret you picked for a match, and preferences such
+          as hiding the home screen bubbles. Uninstalling the app or clearing its data removes them.
+        </p>
+
+        <h2>6. Services the app uses</h2>
+        <table>
+          <tr>
+            <th>Service</th>
+            <th>What it collects</th>
+            <th>Why</th>
+          </tr>
+          <tr>
+            <td>Google AdMob</td>
+            <td>Advertising ID, device and app information, IP address, and how you interact with ads.</td>
+            <td>
+              To show ads, measure them and prevent fraud. Where the law requires it (for example in the EEA and UK),
+              the app asks for your consent first, and shows only non-personalised ads if you don't agree.
+            </td>
+          </tr>
+          <tr>
+            <td>Firebase Analytics</td>
+            <td>
+              App usage events (for example "match started", "match ended", "room created", "friend added", ad events)
+              with simple details such as the game and the result; device model, OS version, language, country and an
+              app instance ID.
+            </td>
+            <td>To understand which features are used and improve the app.</td>
+          </tr>
+          <tr>
+            <td>Firebase Crashlytics</td>
+            <td>Crash logs and diagnostics: device model, OS version, app version and the app's state at the crash.</td>
+            <td>To find and fix bugs.</td>
+          </tr>
+          <tr>
+            <td>Firebase App Check and Remote Config</td>
+            <td>Device integrity tokens and app settings requests.</td>
+            <td>To protect the online features from abuse and to adjust settings without an update.</td>
+          </tr>
+          <tr>
+            <td>RevenueCat</td>
+            <td>An anonymous app user ID and your purchase history (no payment details).</td>
+            <td>To unlock purchases such as removing ads. Payments are handled by Google Play.</td>
+          </tr>
+        </table>
+        <p>
+          Google handles data under its own policies:
+          <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
+          <a href="https://policies.google.com/technologies/partner-sites"
+            >How Google uses information from apps that use its services</a
+          >
+          and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. RevenueCat:
+          <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.
+        </p>
+
+        <h2>7. Content the app downloads</h2>
+        <p>
+          The app downloads translations and settings from GitHub (raw.githubusercontent.com). Like any web server,
+          GitHub receives your IP address when the app downloads these files. No personal information is sent with these
+          requests.
+        </p>
+
+        <h2>8. Permissions</h2>
+        <ul>
+          <li>
+            <strong>Camera</strong>: only when you choose to scan a friend's QR code. Images are not saved or sent.
+          </li>
+          <li><strong>Vibration</strong>: for game feedback (you can turn it off in Profile).</li>
+          <li><strong>Internet</strong>: for online play, ads and the services above.</li>
+        </ul>
+        <p>The app does not use your location, microphone, contacts, photos or files.</p>
+
+        <h2>9. Sharing</h2>
+        <p>
+          I do not sell or rent your information. Data is shared only with the service providers named above so they can
+          provide their service, with other players as described in section 2, or if the law requires it.
+        </p>
+
+        <h2>10. Security and retention</h2>
+        <p>
+          All data the app sends travels over encrypted connections (HTTPS). Database rules let each player change only
+          their own data. Match rooms are removed within about a day, guest data 7 days after the last visit, and
+          signed-in accounts when you delete them. Reports are kept as long as needed to review them.
+        </p>
+
+        <h2>11. Your choices</h2>
+        <ul>
+          <li>Change your name and avatar any time in Profile → Edit profile.</li>
+          <li>
+            Delete your account and its online data in the app (Profile → Delete account), or see
+            <a href="delete-account.html">how to delete your account</a>.
+          </li>
+          <li>
+            Reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings (on Android:
+            Settings → Privacy → Ads).
+          </li>
+          <li>
+            Ask me for a copy of your data, or to delete it:
+            <a href="mailto:jihadhasanjoy@gmail.com">jihadhasanjoy@gmail.com</a>.
+          </li>
+        </ul>
+
+        <h2>12. Children</h2>
+        <p>
+          Quiz Clash is a general-audience game for players aged 13 and over. It is not directed at children under 13,
+          and I do not knowingly collect personal information from them. If you believe a child has used the app,
+          contact me and I will delete their data.
+        </p>
+
+        <h2>13. Changes to this policy</h2>
+        <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+        <h2>14. Contact</h2>
+        <p>
+          Jihad Hasan Joy<br />
+          <a href="mailto:jihadhasanjoy@gmail.com">jihadhasanjoy@gmail.com</a>
+        </p>
+      </div>
+    </main>
+  </body>
+</html>
